@@ -6,7 +6,7 @@ A [Windhawk](https://windhawk.net/) mod that changes how Windows 11 Search split
 
 | Before | After |
 |---|---|
-| ![Windows Search with the default narrow results panel](images/before.png) | ![Windows Search with a wider results panel](images/after.png) |
+| ![Windows Search with the default narrow results panel](images/Before.png) | ![Windows Search with a wider results panel](images/After.png) |
 
 ## Features
 
